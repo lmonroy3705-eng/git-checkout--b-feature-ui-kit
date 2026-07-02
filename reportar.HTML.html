@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reportar Incidente</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="contenedor-principal">
+    <header class="cabecera">
+      <h1>Reportar Nuevo Incidente</h1>
+    </header>
+
+    <nav class="menu-lateral">
+      <ul>
+        <li><a href="index.html">📊 Dashboard</a></li>
+        <li><a href="reportar.html">📝 Reportar Incidente</a></li>
+        <li><a href="tickets.html">🎫 Ver Tickets</a></li>
+      </ul>
+    </nav>
+
+    <main class="contenido">
+      <h2>Formulario de Reporte</h2>
+      <form>
+        <div class="form-grupo">
+          <label>Tipo de Incidente:</label>
+          <select>
+            <option>Fallos de red</option>
+            <option>Hardware</option>
+            <option>Software</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-grupo">
+          <label>Descripción:</label>
+          <textarea rows="4" placeholder="Explique detalladamente el problema..."></textarea>
+        </div>
+        <div class="form-grupo">
+          <label>Ubicación:</label>
+          <input type="text" placeholder="Área o departamento">
+        </div>
+        <button type="submit">Enviar Reporte</button>
+      </form>
+    </main>
+
+    <footer class="pie-pagina">
+      &copy; 2026 Sistema de Incidentes
+    </footer>
+  </div>
+</body>
+</html>
